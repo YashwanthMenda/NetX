@@ -112,10 +112,6 @@ OS:
 (all versions of these windows, including windows 7 proffessional)
 
 
-## Installing:
-
-Website: https://cysentry.vercel.app
-
 No modifications need to be made, just run the executable after downloading from the website
 
 
@@ -124,24 +120,6 @@ No modifications need to be made, just run the executable after downloading from
 1) Open the "NetX.py" and run the file using python.
 
 2) The App's GUI appears and then you can use it.
-
-## Authors:
-
-1) Ramachandra Bhardwaj- sriramch2005@gmail.com
-
-2) Somanath - somanathnayak1304@gmail.com
-
-3) Anurag - anuragnarsingoju@gmail.com
-
-4) Srisai - srisaisagarla@gmail.com
-
-5) Pranav - pranavdingary@gmail.com
-
-6) Suchith
-
-Version History:
-
-    0.1 - Initial Release
 
 Acknowledgments:
 
